@@ -7,7 +7,7 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270034+00:00"
+    "updated": "2026-12-24T14:59:36.818269+00:00"
   },
   "gpu-5070ti": {
     "category": "GPU",
@@ -17,7 +17,7 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270053+00:00"
+    "updated": "2026-12-24T14:59:36.818287+00:00"
   },
   "gpu-9070xt": {
     "category": "GPU",
@@ -27,7 +27,7 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270059+00:00"
+    "updated": "2026-12-24T14:59:36.818294+00:00"
   },
   "cpu-9800x3d": {
     "category": "CPU",
@@ -37,7 +37,7 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270066+00:00"
+    "updated": "2026-12-24T14:59:36.818299+00:00"
   },
   "cpu-265k": {
     "category": "CPU",
@@ -47,7 +47,7 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270070+00:00"
+    "updated": "2026-12-24T14:59:36.818306+00:00"
   },
   "mobo-b650": {
     "category": "Motherboard",
@@ -57,7 +57,7 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270074+00:00"
+    "updated": "2026-12-24T14:59:36.818311+00:00"
   },
   "ram-32-6000": {
     "category": "RAM",
@@ -67,7 +67,7 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270078+00:00"
+    "updated": "2026-12-24T14:59:36.818315+00:00"
   },
   "ssd-2tb-g4": {
     "category": "Storage",
@@ -77,7 +77,7 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270082+00:00"
+    "updated": "2026-12-24T14:59:36.818319+00:00"
   },
   "psu-750-gold": {
     "category": "PSU",
@@ -87,7 +87,7 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270086+00:00"
+    "updated": "2026-12-24T14:59:36.818324+00:00"
   },
   "cooler-240": {
     "category": "Cooler",
@@ -97,6 +97,6 @@
     "cheapest_retailer": null,
     "retailers_in_stock": 0,
     "offers": [],
-    "updated": "2026-12-23T15:02:53.270090+00:00"
+    "updated": "2026-12-24T14:59:36.818328+00:00"
   }
 }
